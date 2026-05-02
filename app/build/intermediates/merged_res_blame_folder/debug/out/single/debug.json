@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.imagegallery.app-merged_res-46:/layout_item_image.xml.flat",
+        "source": "com.example.imagegallery.app-main-48:/layout/item_image.xml"
+    },
+    {
+        "merged": "com.example.imagegallery.app-merged_res-46:/drawable_ic_placeholder.xml.flat",
+        "source": "com.example.imagegallery.app-main-48:/drawable/ic_placeholder.xml"
+    },
+    {
+        "merged": "com.example.imagegallery.app-merged_res-46:/layout_activity_main.xml.flat",
+        "source": "com.example.imagegallery.app-main-48:/layout/activity_main.xml"
+    }
+]

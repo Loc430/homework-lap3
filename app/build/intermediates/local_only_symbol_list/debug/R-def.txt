@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_placeholder
+id etSearch
+id imgPhoto
+id recyclerView
+id tvTags
+layout activity_main
+layout item_image
+string app_name

@@ -1,0 +1,49 @@
+com.example.imagegallery.app-lifecycle-livedata-ktx-2.6.2-0 C:\Users\Admin\.gradle\caches\transforms-3\1df3ef20b014b7cb996b67e9814feaa4\transformed\lifecycle-livedata-ktx-2.6.2\res
+com.example.imagegallery.app-play-services-base-18.0.1-1 C:\Users\Admin\.gradle\caches\transforms-3\25310083a718f18a3047dc936e64270c\transformed\play-services-base-18.0.1\res
+com.example.imagegallery.app-cardview-1.0.0-2 C:\Users\Admin\.gradle\caches\transforms-3\2a37f3f32c2783966bb14fed8f7c050c\transformed\cardview-1.0.0\res
+com.example.imagegallery.app-sqlite-2.4.0-3 C:\Users\Admin\.gradle\caches\transforms-3\2e04787c155fb04019b47b97a498b576\transformed\sqlite-2.4.0\res
+com.example.imagegallery.app-play-services-basement-18.0.0-4 C:\Users\Admin\.gradle\caches\transforms-3\43488d22f808be046497ff696c171a94\transformed\play-services-basement-18.0.0\res
+com.example.imagegallery.app-appcompat-1.6.1-5 C:\Users\Admin\.gradle\caches\transforms-3\45533955110f59b81fa8e1aa54381241\transformed\appcompat-1.6.1\res
+com.example.imagegallery.app-coordinatorlayout-1.1.0-6 C:\Users\Admin\.gradle\caches\transforms-3\4cbd71406715eb785e47663ab7945759\transformed\coordinatorlayout-1.1.0\res
+com.example.imagegallery.app-lifecycle-livedata-core-2.6.2-7 C:\Users\Admin\.gradle\caches\transforms-3\4dd0e100202ecc29d82f89dcad3f490f\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.imagegallery.app-annotation-experimental-1.3.0-8 C:\Users\Admin\.gradle\caches\transforms-3\52bb2409b4dbc51bb46e24e06de45831\transformed\annotation-experimental-1.3.0\res
+com.example.imagegallery.app-paging-runtime-3.2.1-9 C:\Users\Admin\.gradle\caches\transforms-3\53f2b16c48805f0fa2eb2457cb3bff58\transformed\paging-runtime-3.2.1\res
+com.example.imagegallery.app-recyclerview-1.2.1-10 C:\Users\Admin\.gradle\caches\transforms-3\62fb81ea08e84b572564f7ccbde2382d\transformed\recyclerview-1.2.1\res
+com.example.imagegallery.app-emoji2-1.2.0-11 C:\Users\Admin\.gradle\caches\transforms-3\63f2656f4c4e33726e0fb3bc2ccc9a7c\transformed\emoji2-1.2.0\res
+com.example.imagegallery.app-lifecycle-viewmodel-2.6.2-12 C:\Users\Admin\.gradle\caches\transforms-3\72f0061bb66b94341cceef2274f21472\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.imagegallery.app-core-1.12.0-13 C:\Users\Admin\.gradle\caches\transforms-3\7b6bd3c650bb1567b16fcbc9f5d17578\transformed\core-1.12.0\res
+com.example.imagegallery.app-transition-1.2.0-14 C:\Users\Admin\.gradle\caches\transforms-3\811c5201091f1929aa3d6afb404f2205\transformed\transition-1.2.0\res
+com.example.imagegallery.app-room-ktx-2.6.1-15 C:\Users\Admin\.gradle\caches\transforms-3\81995d1ab145f533ad9cfd4b866c628e\transformed\room-ktx-2.6.1\res
+com.example.imagegallery.app-sqlite-framework-2.4.0-16 C:\Users\Admin\.gradle\caches\transforms-3\878906547bcac29d4c862888896edb79\transformed\sqlite-framework-2.4.0\res
+com.example.imagegallery.app-activity-ktx-1.8.1-17 C:\Users\Admin\.gradle\caches\transforms-3\88581082694e7a8d2ed3b57fe60685b4\transformed\activity-ktx-1.8.1\res
+com.example.imagegallery.app-drawerlayout-1.1.1-18 C:\Users\Admin\.gradle\caches\transforms-3\89ea3914aa9dc5644c03e9ae75d0c6ea\transformed\drawerlayout-1.1.1\res
+com.example.imagegallery.app-room-runtime-2.6.1-19 C:\Users\Admin\.gradle\caches\transforms-3\8cd494b628019e61a87d101ba6910ac8\transformed\room-runtime-2.6.1\res
+com.example.imagegallery.app-lifecycle-runtime-2.6.2-20 C:\Users\Admin\.gradle\caches\transforms-3\941c9038728d69e6b9b940efecad36ea\transformed\lifecycle-runtime-2.6.2\res
+com.example.imagegallery.app-paging-runtime-ktx-3.2.1-21 C:\Users\Admin\.gradle\caches\transforms-3\b070375afaa3514a6f334f95157a2fab\transformed\paging-runtime-ktx-3.2.1\res
+com.example.imagegallery.app-savedstate-1.2.1-22 C:\Users\Admin\.gradle\caches\transforms-3\b2eee46bd9f1e0d00374c9dd56d561c7\transformed\savedstate-1.2.1\res
+com.example.imagegallery.app-fragment-1.3.6-23 C:\Users\Admin\.gradle\caches\transforms-3\b97da21c94b55ed47c10c7dd10179add\transformed\fragment-1.3.6\res
+com.example.imagegallery.app-viewpager2-1.0.0-24 C:\Users\Admin\.gradle\caches\transforms-3\c209ede20ace593304b21dbffaa61d28\transformed\viewpager2-1.0.0\res
+com.example.imagegallery.app-lifecycle-runtime-ktx-2.6.2-25 C:\Users\Admin\.gradle\caches\transforms-3\c340852e1490b1dc48cf9cc3bb23382e\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.example.imagegallery.app-material-1.10.0-26 C:\Users\Admin\.gradle\caches\transforms-3\c69f8f39c689375408e03ed021e3dd8e\transformed\material-1.10.0\res
+com.example.imagegallery.app-startup-runtime-1.1.1-27 C:\Users\Admin\.gradle\caches\transforms-3\c7c53497e58d46e37e9706ad9aa08261\transformed\startup-runtime-1.1.1\res
+com.example.imagegallery.app-core-runtime-2.2.0-28 C:\Users\Admin\.gradle\caches\transforms-3\c96ffacf0b2a1d4d9fa5d7777ac9e002\transformed\core-runtime-2.2.0\res
+com.example.imagegallery.app-appcompat-resources-1.6.1-29 C:\Users\Admin\.gradle\caches\transforms-3\cb40f6c23311a04b7dbec0591e7e019d\transformed\appcompat-resources-1.6.1\res
+com.example.imagegallery.app-lifecycle-process-2.6.2-30 C:\Users\Admin\.gradle\caches\transforms-3\cfba00181ceebb59fe47877f485af946\transformed\lifecycle-process-2.6.2\res
+com.example.imagegallery.app-savedstate-ktx-1.2.1-31 C:\Users\Admin\.gradle\caches\transforms-3\d89033c719185efbe09019ac40c09c9a\transformed\savedstate-ktx-1.2.1\res
+com.example.imagegallery.app-lifecycle-viewmodel-ktx-2.6.2-32 C:\Users\Admin\.gradle\caches\transforms-3\ddff2e03753eeda69589cc4facb50acb\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.example.imagegallery.app-lifecycle-livedata-2.6.2-33 C:\Users\Admin\.gradle\caches\transforms-3\de738d23c4df6e4ccc92005586d7826c\transformed\lifecycle-livedata-2.6.2\res
+com.example.imagegallery.app-lifecycle-viewmodel-savedstate-2.6.2-34 C:\Users\Admin\.gradle\caches\transforms-3\dea1974efe0eab8f7a752ea891d650ae\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.imagegallery.app-emoji2-views-helper-1.2.0-35 C:\Users\Admin\.gradle\caches\transforms-3\edfc859765bfd8d1dee666089f989061\transformed\emoji2-views-helper-1.2.0\res
+com.example.imagegallery.app-activity-1.8.1-36 C:\Users\Admin\.gradle\caches\transforms-3\f11ba1f2d78c92a10feb156f011f4df2\transformed\activity-1.8.1\res
+com.example.imagegallery.app-core-ktx-1.12.0-37 C:\Users\Admin\.gradle\caches\transforms-3\f1364ef26db48a6e5d32a443e00be90f\transformed\core-ktx-1.12.0\res
+com.example.imagegallery.app-coil-base-2.5.0-38 C:\Users\Admin\.gradle\caches\transforms-3\f7bed7d0bc1b4a403b4f8b15868ae671\transformed\coil-base-2.5.0\res
+com.example.imagegallery.app-constraintlayout-2.1.4-39 C:\Users\Admin\.gradle\caches\transforms-3\f886aa54234d9474d31211f594ef8604\transformed\constraintlayout-2.1.4\res
+com.example.imagegallery.app-profileinstaller-1.3.1-40 C:\Users\Admin\.gradle\caches\transforms-3\fa017ce615d86a77a4fa84c487b57bb2\transformed\profileinstaller-1.3.1\res
+com.example.imagegallery.app-lifecycle-livedata-core-ktx-2.6.2-41 C:\Users\Admin\.gradle\caches\transforms-3\fa4b3bdfbc78be6028b7bcb5e531d86b\transformed\lifecycle-livedata-core-ktx-2.6.2\res
+com.example.imagegallery.app-pngs-42 D:\Study - Android\lap3\imagegallery\app\build\generated\res\pngs\debug
+com.example.imagegallery.app-resValues-43 D:\Study - Android\lap3\imagegallery\app\build\generated\res\resValues\debug
+com.example.imagegallery.app-packageDebugResources-44 D:\Study - Android\lap3\imagegallery\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.imagegallery.app-packageDebugResources-45 D:\Study - Android\lap3\imagegallery\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.imagegallery.app-merged_res-46 D:\Study - Android\lap3\imagegallery\app\build\intermediates\merged_res\debug
+com.example.imagegallery.app-debug-47 D:\Study - Android\lap3\imagegallery\app\src\debug\res
+com.example.imagegallery.app-main-48 D:\Study - Android\lap3\imagegallery\app\src\main\res
